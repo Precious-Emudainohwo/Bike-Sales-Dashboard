@@ -75,6 +75,8 @@ Some insights revealed from the dashboard include:
 * Clean, business-friendly dashboard layout
 * Multiple perspectives on customer behavior
 
+
+dashboard-preview.png.png
 ---
 
 ## How to Use
