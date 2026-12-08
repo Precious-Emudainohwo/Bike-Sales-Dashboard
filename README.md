@@ -85,4 +85,7 @@ Some insights revealed from the dashboard include:
 4. Explore how customer behavior changes across different segments.
 
 
-https://github.com/Precious-Emudainohwo/Bike-Sales-Dashboard/blob/main/dashboard-preview.png.png
+
+## Dashboard Preview
+
+![Bike Purchases Dashboard](https://github.com/Precious-Emudainohwo/Bike-Sales-Dashboard/blob/main/dashboard-preview.png.png)
