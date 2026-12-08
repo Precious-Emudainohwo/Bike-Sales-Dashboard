@@ -75,8 +75,6 @@ Some insights revealed from the dashboard include:
 * Clean, business-friendly dashboard layout
 * Multiple perspectives on customer behavior
 
-
-dashboard-preview.png.png
 ---
 
 ## How to Use
@@ -85,3 +83,6 @@ dashboard-preview.png.png
 2. Open the **Dashboard** sheet
 3. Use the slicers to filter by occupation or marital status
 4. Explore how customer behavior changes across different segments.
+
+
+https://github.com/Precious-Emudainohwo/Bike-Sales-Dashboard/blob/main/dashboard-preview.png.png
